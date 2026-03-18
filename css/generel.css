@@ -1,0 +1,191 @@
+/* ===== FONT ===== */
+
+@font-face {
+  font-family: "Inter";
+  src: url("../fonts/Inter.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+}
+
+/* ===== BASE ===== */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  background: white;
+  color: #111;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ===== LAYOUT ===== */
+
+.container {
+  max-width: 430px;
+  margin: 0 auto;
+  padding: 20px;
+
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ===== HEADER ===== */
+
+header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+header h1 {
+  font-size: 48px;
+  font-weight: 900;
+  margin: 0;
+  letter-spacing: 1px;
+}
+
+/* ===== TYPOGRAPHY ===== */
+
+h2 {
+  font-size: 22px;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+p {
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+/* ===== INTRO ===== */
+
+.intro p {
+  margin-bottom: 40px;
+}
+
+/* ===== CTA ===== */
+
+.cta {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 40px;
+}
+
+.cta-button {
+  display: block;
+  width: 100%;
+  padding: 16px;
+  text-align: center;
+  background: #e6e6e6;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #111;
+  font-weight: 500;
+}
+
+.cta-button:hover {
+  background: #dcdcdc;
+}
+
+/* ===== IMAGE ===== */
+
+.image img {
+  border-radius: 6px;
+}
+
+/* ===== TESTIMONY ===== */
+
+.testimony {
+  margin-top: 30px;
+  font-size: 15px;
+  color: #333;
+  font-style: italic;
+}
+
+/* ===== HIDDEN HEADINGS ===== */
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+}
+
+/* ===== FOOTER ===== */
+
+footer {
+  margin-top: auto;
+  background: #e6e6e6;
+  padding: 14px;
+  text-align: center;
+  font-weight: 500;
+}
+
+/* ===== TABLET ===== */
+
+@media (min-width: 768px) {
+  .container {
+    max-width: 700px;
+  }
+
+  h2 {
+    font-size: 26px;
+  }
+
+  p {
+    font-size: 16px;
+  }
+
+  .cta {
+    flex-direction: row;
+  }
+
+  .cta-button {
+    flex: 1;
+  }
+
+  .image {
+    display: flex;
+    justify-content: center;
+  }
+
+  .image img {
+    max-width: 600px;
+  }
+}
+
+/* ===== DESKTOP ===== */
+
+@media (min-width: 1024px) {
+  .container {
+    max-width: 900px;
+  }
+
+  header h1 {
+    font-size: 64px;
+  }
+
+  h2 {
+    font-size: 30px;
+  }
+
+  p {
+    font-size: 17px;
+  }
+
+  .image img {
+    max-width: 700px;
+  }
+}
